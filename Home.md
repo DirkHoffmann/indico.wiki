@@ -1,1 +1,6 @@
-Welcome to the indico wiki!
+# Indico
+
+Welcome to the **Indico** wiki!
+
+## Resources
+ * [[Administrators|Admins]]
