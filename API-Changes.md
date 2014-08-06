@@ -7,9 +7,6 @@ Removed:
 * **_fossil**: since Fossil are not used anymore to serialize
 * **complete**: for simplicity and performance reasons, this has been removed. You should instead now compare the number of results with the expected amount
 
-Added:
-* **additionalInfo**: ???
-
 ### Reservations
 Added:
 * **is_cancelled**: indicates that the reservation has been cancelled by the owner
