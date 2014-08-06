@@ -4,7 +4,7 @@
 
 ### General
 Removed:
-* **_fossil**: since Fossil are not used anymore to serialize
+* **_fossil**: arguments starting with underscore are used only internally. `_fossil` is now obsolete.
 * **complete**: for simplicity and performance reasons, this has been removed. You should instead now compare the number of results with the expected amount
 
 ### Reservations
