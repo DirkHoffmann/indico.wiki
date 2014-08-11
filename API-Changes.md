@@ -12,8 +12,8 @@ Added:
 * **is_cancelled**: indicates that the reservation has been cancelled by the owner
 * **is_rejected**: indicates that the reservation has been rejected
 * **needs_assistance**: the meeting/presentation requires assistance for setup.
-* **repeat_unit**: indicates the frequency: *0* for single reservation, *1* for daily, *2* for weekly and *3* for monthly.
-* **repeat_step**: indicates the multiplier of the frequency (e.g. every 2 weeks, every month, etc..)
+* **repeat_frequency**: indicates the frequency: *0* for single reservation, *1* for daily, *2* for weekly and *3* for monthly.
+* **repeat_interval**: indicates the multiplier of the frequency (e.g. every 2 weeks, every month, etc..)
 
 ### Rooms
 Changes:
