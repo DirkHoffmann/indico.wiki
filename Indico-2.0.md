@@ -1,7 +1,7 @@
 ## Plugins
 
- Plugin name | Repository | Status | Migration-ready 
--------------|------------|--------|-----------------
+ Plugin name     | Repository | Status | Migration-ready 
+-----------------|------------|--------|-----------------
  chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
  piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO?
  search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | NO?
