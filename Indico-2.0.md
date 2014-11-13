@@ -1,0 +1,10 @@
+## Plugins
+
+ Plugin name | Repository | Status | Migration-ready 
+-------------|------------|--------|-----------------
+ chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
+ importer | [indico-plugin-importer](https://github.com/indico/indico-plugin-importer) | DONE | NO?
+ importer-invenio | [indico-plugin-importer-invenio](https://github.com/indico/indico-plugin-importer-invenio) | DONE | N/A?
+ livesync | [indico-plugin-livesync](https://github.com/indico/indico-plugin-livesync) | ONGOING | ONGOING
+ livesync-cern | [indico-plugin-livesync-cern](https://gitlab.cern.ch/indico/indico-plugin-livesync-cern) | ONGOING | N/A
+ livesync-invenio | [indico-plugin-livesync-invenio](https://github.com/indico/indico-plugin-livesync-invenio) | ONGOING | N/A
