@@ -4,7 +4,7 @@
 -------------|------------|--------|-----------------
  example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | N/A
  chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
- piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO?
+ piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO (settings)
  search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | NO?
  search-invenio  | [indico-plugin-search-invenio](https://github.com/indico/indico-plugin-search-invenio) | DONE | N/A
  search-cern | [indico-plugin-search-cern](https://gitlab.cern.ch/indico/indico-plugin-search-cern) | DONE | N/A
