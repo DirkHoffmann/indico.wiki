@@ -3,7 +3,9 @@
  Plugin name | Repository | Status | Migration-ready 
 -------------|------------|--------|-----------------
  example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | N/A
+ foundationsync     | [indico-plugin-foundationsync](https://gitlab.cern.ch/indico/indico-plugin-foundationsync) | DONE | MANUAL
  chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
+ outlook     | [indico-plugin-outlook](https://gitlab.cern.ch/indico/indico-plugin-outlook) | DONE | YES
  piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO?
  search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | N/A
  search-invenio  | [indico-plugin-search-invenio](https://github.com/indico/indico-plugin-search-invenio) | DONE | NO (settings)
