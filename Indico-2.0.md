@@ -2,7 +2,7 @@
 
  Plugin name | Repository | Status | Migration-ready 
 -------------|------------|--------|-----------------
- example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | YES
+ example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | N/A
  chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
  piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO?
  search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | NO?
