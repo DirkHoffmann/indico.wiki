@@ -2,6 +2,7 @@
 
  Plugin name | Repository | Status | Migration-ready 
 -------------|------------|--------|-----------------
+ example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | YES
  chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
  piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | NO?
  search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | NO?
@@ -12,3 +13,4 @@
  livesync | [indico-plugin-livesync](https://github.com/indico/indico-plugin-livesync) | ONGOING | ONGOING
  livesync-cern | [indico-plugin-livesync-cern](https://gitlab.cern.ch/indico/indico-plugin-livesync-cern) | ONGOING | N/A
  livesync-invenio | [indico-plugin-livesync-invenio](https://github.com/indico/indico-plugin-livesync-invenio) | ONGOING | N/A
+ livesync-debug | [indico-plugin-livesync-debug](https://github.com/indico/indico-plugin-livesync-debug) | ONGOING? | N/A
