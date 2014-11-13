@@ -11,8 +11,8 @@
  search-invenio  | [indico-plugin-search-invenio](https://github.com/indico/indico-plugin-search-invenio) | DONE | YES
  search-cern | [indico-plugin-search-cern](https://gitlab.cern.ch/indico/indico-plugin-search-cern) | DONE | YES
  importer | [indico-plugin-importer](https://github.com/indico/indico-plugin-importer) | DONE | N/A
- importer-invenio | [indico-plugin-importer-invenio](https://github.com/indico/indico-plugin-importer-invenio) | DONE | NO (settings)
- livesync | [indico-plugin-livesync](https://github.com/indico/indico-plugin-livesync) | ONGOING | ONGOING
+ importer-invenio | [indico-plugin-importer-invenio](https://github.com/indico/indico-plugin-importer-invenio) | DONE | YES
+ livesync | [indico-plugin-livesync](https://github.com/indico/indico-plugin-livesync) | ONGOING | YES
  livesync-cern | [indico-plugin-livesync-cern](https://gitlab.cern.ch/indico/indico-plugin-livesync-cern) | ONGOING | N/A
  livesync-invenio | [indico-plugin-livesync-invenio](https://github.com/indico/indico-plugin-livesync-invenio) | ONGOING | N/A
  livesync-debug | [indico-plugin-livesync-debug](https://github.com/indico/indico-plugin-livesync-debug) | ONGOING? | N/A
