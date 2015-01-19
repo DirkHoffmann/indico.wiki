@@ -3,16 +3,22 @@
  Plugin name | Repository | Status | Migration-ready
 -------------|------------|--------|-----------------
  example  | [indico-plugin-example](https://github.com/indico/indico-plugin-example) | DONE | N/A
- foundationsync     | [indico-plugin-foundationsync](https://gitlab.cern.ch/indico/indico-plugin-foundationsync) | DONE | MANUAL
- chat     | [indico-plugin-chat](https://github.com/indico/indico-plugin-chat) | DONE | YES
- outlook     | [indico-plugin-outlook](https://gitlab.cern.ch/indico/indico-plugin-outlook) | DONE | YES
- piwik    | [indico-plugin-piwik](https://github.com/indico/indico-plugin-piwik) | DONE | YES
- search   | [indico-plugin-search](https://github.com/indico/indico-plugin-search) | DONE | N/A
- search-invenio  | [indico-plugin-search-invenio](https://github.com/indico/indico-plugin-search-invenio) | DONE | YES
- search-cern | [indico-plugin-search-cern](https://gitlab.cern.ch/indico/indico-plugin-search-cern) | DONE | YES
- importer | [indico-plugin-importer](https://github.com/indico/indico-plugin-importer) | DONE | N/A
- importer-invenio | [indico-plugin-importer-invenio](https://github.com/indico/indico-plugin-importer-invenio) | DONE | YES
- livesync | [indico-plugin-livesync](https://github.com/indico/indico-plugin-livesync) | ONGOING | YES
- livesync-cern | [indico-plugin-livesync-cern](https://gitlab.cern.ch/indico/indico-plugin-livesync-cern) | ONGOING | N/A
- livesync-invenio | [indico-plugin-livesync-invenio](https://github.com/indico/indico-plugin-livesync-invenio) | ONGOING | N/A
- livesync-debug | [indico-plugin-livesync-debug](https://github.com/indico/indico-plugin-livesync-debug) | ONGOING? | N/A
+ foundationsync     | [indico-plugins-cern][1] | DONE | MANUAL
+ chat     | [indico-plugins][2] | DONE | YES
+ outlook     | [indico-plugins-cern][1] | DONE | YES
+ piwik    | [indico-plugins][2] | DONE | YES
+ search   | [indico-plugins][2] | DONE | N/A
+ search-invenio  | [indico-plugins][2] | DONE | YES
+ search-cern | [indico-plugins-cern][1] | DONE | YES
+ importer | [indico-plugins][2] | DONE | N/A
+ importer-invenio | [indico-plugins][2] | DONE | YES
+ livesync | [indico-plugins][2] | DONE | YES
+ livesync-cern | [indico-plugins-cern][1] | DONE | N/A
+ livesync-invenio | [indico-plugins][2] | DONE | N/A
+ livesync-debug | [indico-plugins][2] | DONE | N/A
+ payment-manual | [indico-plugins][2] | DONE | N/A
+ payment-paypal | [indico-plugins][2] | DONE | YES
+ payment-cern | [indico-plugins-cern][1] | DONE | YES
+
+[1]: https://gitlab.cern.ch/indico/indico-plugins-cern
+[2]: https://github.com/indico/indico-plugins
