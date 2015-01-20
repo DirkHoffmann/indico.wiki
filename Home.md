@@ -7,3 +7,5 @@ Welcome to the **Indico** wiki!
 
 ## Development
  * [[Indico 2.0]]
+
+Are these changes propagated into the original repository automatically?
