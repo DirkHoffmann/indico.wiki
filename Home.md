@@ -9,4 +9,5 @@ Welcome to the **Indico** wiki!
  * [[Indico 2.0]]
 
 Q: Are these changes propagated into the original repository automatically?
+
 A: No. So How can I do it?
