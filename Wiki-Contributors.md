@@ -20,3 +20,7 @@ If you want to contribute to this wiki, there are essentially two possibilities:
 ### Expert mode
 
 Besides the method described above, you can of course `git clone`, edit, `git commit` and request a pull from your local or any other repository clone, in a way equivalent to the procedure above.
+
+## Cheat sheet for indico/indico admins
+
+_Add here?_
