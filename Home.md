@@ -21,6 +21,7 @@ CERN indico help is [here](http://indico.cern.ch/help).
 
 ## Resources
  * [[Administrators]]
+ * **Translators**: Indico is using a [project on transifex](https://www.transifex.com/organization/indico/dashboard) for managing the [i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization) files.
 
 ## Development
  * [[Indico 2.0]]
