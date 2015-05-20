@@ -24,3 +24,4 @@ Note that there are presently four sources of indico documentation:
 
 ## Development
  * [[Indico 2.0]]
+ * [[Plugins]]
