@@ -10,3 +10,4 @@ _I will need some more time to put this properly into github, but here are the i
 * Plugin should appear on the e-payment plugins page together with CERNYellowPay, payPal, skipjack, worldPay, 
 yellowPay
 
+Integration instructions are [available on the Paybox site](http://www1.paybox.com/espace-integrateur-documentation/manuels/) [[en here](http://www1.paybox.com/espace-integrateur-documentation/manuels/?lang=en)].
