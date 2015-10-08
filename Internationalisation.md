@@ -316,4 +316,4 @@ We have a [transifex project for Indico](https://www.transifex.net/projects/p/in
 
 ## Resources
 
-( [Here's a nice presentation](http://pyvideo.org/video/1746/internationalization-and-localization-done-right), by Ruchi Varshney, on i18n done right in Python. The examples are Django-based, but the principles are the exact same.
+ * [Here's a nice presentation](http://pyvideo.org/video/1746/internationalization-and-localization-done-right), by Ruchi Varshney, on i18n done right in Python. The examples are Django-based, but the principles are the exact same.
