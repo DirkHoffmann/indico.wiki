@@ -178,9 +178,11 @@ print _('%s : status set to %s) % (xy, _("REFUSED"))
 print _('%s : status set to %s) % (xy, _("ACCEPTED"))
 ```
 The german translations could be: 
-| PENDING | PENDING (Warteschlange) |
-| REFUSED | REFUSED (abgelehnt) |
-| ACCEPTED | ACCEPTED (bestätigt) |
+| PENDING  | PENDING (Warteschlange) |
+--------------------------------------
+| REFUSED  | REFUSED (abgelehnt)     |
+--------------------------------------
+| ACCEPTED | ACCEPTED (bestätigt)    |
 
 A similar complication is the case of "material" (example en-fr) and the pre-defined values:
 | Slides | Transparents |
