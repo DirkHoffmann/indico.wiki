@@ -38,13 +38,26 @@ print _('Fetch {} cows').format(number)
 
 It is, then, important, that translators are aware of how format strings work. Babel can handle them easily, and even warn you whenever the translation does not include the correct characters, etc.
 
-### Plurals
-
-However, this is not enough. Suppose that 'number = 1'. How do we handle that? We could add an `if` expression and a single translation for "Fetch 1 cow". However, there is an easier/cleaner way:
+Speaking of format strings, there are several ways of specifying them in Python. E.g.:
 
 ```python
-from indico.util.i18n import ungettext # unicode ngettext
-print ungettext("Fetch %s cow", "Fetch %s cows", number) % number
+"I would like a %s and a %s" % ('shrubbery', 'grrrrail')  # old-style format strings
+"I would like a %(first)s and a %(second)s" % {first: 'shrubbery', second: 'grrrrail'}  # old-style named fields
+"I would like a {} and a {}".format('shrubbery', 'grrrrail')  # new-style format strings (abbreviated)
+"I would like a {0} and a {1}".format('shrubbery', 'grrrrail')  # "explicit" new-style format strings
+"I would like a {first} and a {second}".format(first='shrubbery', second='grrrrail')  # new-style named fields
+```
+
+While we recently tend to favour new-style format strings (in their abbreviated form), it is possible that old sections of the code still use `%s`.
+**If the sentence you are translating contains more than one replacement field, then it's essential that translations can set the order of clauses in a sentence. That means that `{0} ... {1}` is favored over `{} ... {}`. Different languages use different grammatical constructs. We shouldn't assume they will all behave the same way.**
+
+### Plurals
+
+However, this is not enough. Languages normally establish a difference between singular and plural. Suppose that 'number = 1' (singular). How do we handle that? We could add an `if` expression and a single translation for "Fetch 1 cow". However, there is an easier/cleaner way:
+
+```python
+from indico.util.i18n import ungettext
+print ungettext("Fetch {} cow", "Fetch {} cows", number).format(number)
 ```
 
 You might be asking why we do not simply do:
