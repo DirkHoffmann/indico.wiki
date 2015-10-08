@@ -304,7 +304,7 @@ After this, it's time to commit the result and push it to the global repo, so th
 After all translation work is finished, you should replace the `*.po` files with the ones downloaded from Transifex, and compile the dictionaries:
 
 ```
-python setup.py compile_catalog
+$ indico i18n compile_catalog
 ```
 
 Notice that the JS dictionary gets automatically generated from the `*.po` files (no need to explicitly compile it).
