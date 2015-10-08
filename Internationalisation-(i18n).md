@@ -22,21 +22,21 @@ Fetchez la vache
 
 (imagining that we had a previously loaded a [Franglais](https://en.wikipedia.org/wiki/Franglais) dictonary, of course)
 
-A dictionary is just a map that associates an "original string" with a "translated string". Every language will have its own dictionary, that is application dependent and had to be loaded beforehand (we will see more below). 
+A dictionary is just a map that associates an "original string" with a "translated string". Every language will have its own dictionary, that is application dependent and has to be loaded beforehand (we will see more below). 
 
-Anyone who has done (web) interface programming before can immediately see some tricky use cases that would not work. For example:
-
-```python
-print _('Fetch %d cows' % number)
-```
-
-would imply that we have an infinite dictionary. Of course the fix is easy:
+Anyone who has done (web) interface programming before can immediately sport some tricky use cases. For example:
 
 ```python
-print _('Fetch %d cows') % number
+print _('Fetch {} cows'.format(number))
 ```
 
-And both Babel and `msgfmt` can handle format strings, and even warn you whenever the translation does not include the correct characters, etc.
+would require us to have an infinite dictionary. Of course the fix is easy:
+
+```python
+print _('Fetch {} cows').format(number)
+```
+
+It is, then, important, that translators are aware of how format strings work. Babel can handle them easily, and even warn you whenever the translation does not include the correct characters, etc.
 
 ### Plurals
 
