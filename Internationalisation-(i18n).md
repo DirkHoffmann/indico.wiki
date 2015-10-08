@@ -49,6 +49,7 @@ Speaking of format strings, there are several ways of specifying them in Python.
 ```
 
 While we recently tend to favour new-style format strings (in their abbreviated form), it is possible that old sections of the code still use `%s`.
+
 **IMPORTANT:** If the sentence you are translating contains more than one replacement field, then it's essential that translations can set the order of clauses in a sentence. That means that `{0} ... {1}` is favored over `{} ... {}`. Different languages use different grammatical constructs. We shouldn't assume they will all behave the same way.
 
 ### Plurals
