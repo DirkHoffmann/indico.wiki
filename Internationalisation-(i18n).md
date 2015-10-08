@@ -64,10 +64,10 @@ print ungettext("Fetch {} cow", "Fetch {} cows", number).format(number)
 You might be asking why we do not simply do:
 
 ```python
-print "%s %s %s" % (_("Fetch"), number, ungettext("cow", "cows", number)) 
+print "{0} {1} {2}".format(_("Fetch"), number, ungettext("cow", "cows", number)) 
 ```
 
-The answer is: we should *never* make any assumptions about the order of words in a sentence. If in English it is generally true that the verb comes before the object, for other languages that may not be right. That's why it's better to spend some more characters and translate the whole sentence - like this, translators won't see themselves limited by the assumptions you've done in your code.
+The answer is: once again, we should *never* make any assumptions about the order of words in a sentence. That's why it's better to spend some more characters and translate the whole sentence - like this, translators won't see themselves limited by the assumptions you've done in your code.
 
 Another good example:
 
@@ -79,7 +79,7 @@ Which in Franglais would be `Fetchez la vache` or `Fetchez les vaches` (notice t
 
 ### Translating variable sentences
 
-...speaking of which, a common case that keeps showing up while developing i18n code is one in which a part of a sentence changes:
+... speaking of which, a common case that keeps showing up while developing i18n code is one in which a part of a sentence changes:
 
 ```
 Your abstract is set as ACCEPTED
@@ -123,7 +123,7 @@ This can, however, get pretty messy if there are many possible states. You will 
 
 You will bump into this case particularly when trying to make text that contains HTML code i18n-aware. String formatting can help, but many times you will find out that there is no optimal solution, only a lesser evil.
 
-### !Dates/Times
+### Dates/Times
 
 It is tempting to use Python stdlib's `strftime()` each time we want to convert a `datetime` to a string. However, this function uses the currently set locale by default (process-specific), which is not thread safe. Babel provides a `format_datetime` function that works more or less the same way and can take a locale as parameter. We put a wrapper around it so that it takes the currently defined (thread-specific) Indico locale, making things easier for everyone.
 
@@ -147,7 +147,6 @@ Timezones are also supported:
 >>> format_datetime(now_utc(), locale='pt_PT', format='full', timezone=timezone('Europe/Zurich'))
 'quinta-feira, 28 de Julho de 2011 14H45m18s Horário Suíça'
 ```
-
 Custom formats may be specified using [LDML](http://babel.edgewall.org/wiki/Documentation/dates.html#pattern-syntax):
 
 ```python
@@ -157,6 +156,7 @@ Custom formats may be specified using [LDML](http://babel.edgewall.org/wiki/Docu
 
 More information can be found at [Babel's docs on Date Formatting](http://babel.edgewall.org/wiki/Documentation/dates.html).
 
+**Important:** Using your own format is seldom the right thing to do, since date formats change a lot between locales, even in their short versions (e.g. `2011 d.C.` vs `2011 AD`, not to mention week day names).
 
 ### !Days/Months
 
@@ -177,12 +177,13 @@ print _('%s : status set to %s) % (xy, _("PENDING"))
 print _('%s : status set to %s) % (xy, _("REFUSED"))
 print _('%s : status set to %s) % (xy, _("ACCEPTED"))
 ```
-The german translations could be: 
-| PENDING  | PENDING (Warteschlange) |
---------------------------------------
-| REFUSED  | REFUSED (abgelehnt)     |
---------------------------------------
-| ACCEPTED | ACCEPTED (bestätigt)    |
+The german translations could be:
+
+| Word    | Translation            |
+|---------|------------------------|
+|PENDING  | PENDING (Warteschlange)|
+|REFUSED  | REFUSED (abgelehnt)    |
+|ACCEPTED | ACCEPTED (bestätigt)   |
 
 A similar complication is the case of "material" (example en-fr) and the pre-defined values:
 | Slides | Transparents |
