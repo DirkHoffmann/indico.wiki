@@ -158,14 +158,11 @@ More information can be found at [Babel's docs on Date Formatting](http://babel.
 
 **Important:** Using your own format is seldom the right thing to do, since date formats change a lot between locales, even in their short versions (e.g. `2011 d.C.` vs `2011 AD`, not to mention week day names).
 
-### !Days/Months
+### Days/Months
 
-A special case of date/time translation is the translation of _fixed names_ for week days or months. 
-Presently "Mon", "Tue", ... and "Jan", "Feb", ... are translated strings in PO files.
-Obviously we would a function for that, rather than requesting all translations from human translators.
-[Here](http://babel.edgewall.org/wiki/Documentation/display.html) are the instructions, 
-if you need to get properly translated week day and month names, etc.
-
+A special case of date/time translation is the translation of names of week days or months. 
+In the past, strings like "Mon", "Tue", ... and "Jan", "Feb", ... were translated strings in PO files.
+Obviously, it's better to [use a built-in function](http://babel.edgewall.org/wiki/Documentation/display.html), rather than requesting all translations from human translators.
 
 ### The use of English
 
@@ -185,28 +182,37 @@ The german translations could be:
 |REFUSED  | REFUSED (abgelehnt)    |
 |ACCEPTED | ACCEPTED (bestätigt)   |
 
-A similar complication is the case of "material" (example en-fr) and the pre-defined values:
-| Slides | Transparents |
-| Minutes | Compte-rendu |
-Whereas a "fr" user should be able to submit his slides as *Transparencies*, an "en" reader should see them under *Slides*.
+A similar complication applies to user-defined strings that end up stored in the DB. It's the case of attachment/material folder names (example `en-fr`) and their default values:
 
+| English | French       |
+|---------|--------------|
+| Slides  | Transparents |
+| Minutes | Compte-rendu |
+
+Whereas a `fr` user should be able to submit his/her slides as *Transparents*, an `en` reader should see them under *Slides*.
 
 ### Punctuation
 
-Punctuations and marks should be integrated in the original strings 
+Punctuation should be integrated in the original strings
+
 ```python
-print _('Error: <font color="red">%s</font>') % _('Cannot perform!')
+print _('Error: <font color="red">%s</font>') % _('Cannot execute!')
 ```
 rather than added automatically
+
 ```python
-print _('Error: <font color="red">%s!</font>') % _('Cannot perform')  # WRONG!
+print _('Error: <font color="red">%s!</font>') % _('Cannot execute')  # WRONG!
 ```
 
 Explanation: 
-In this example the spanish equivalent would use the form ```
-'¡No puede ejecutar!'```, 
-whereas french typography requests ```
-'Ne peut pas exécuter&nbsp;!'```.
+In this example the spanish equivalent would use the form 
+```
+'¡No puede ejecutar!'
+```, 
+whereas french typography requests 
+```
+'Ne peut pas exécuter !'
+```.
 
 
 ### Numerical values
