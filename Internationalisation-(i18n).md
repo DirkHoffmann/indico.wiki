@@ -1,26 +1,28 @@
 # Internationalization: Quick Start
 
-From v0.98 on, Indico relies on [Babel](http://babel.edgewall.org) in order to manage language dictionaries and provide some basic date formatting and other locale-related functions.
+From v0.98 on, Indico relies on [Babel](http://babel.edgewall.org) to manage language dictionaries and provide some basic date formatting and other locale-related functions.
 
 ## Writing i18n-aware code
 
 ### The basics
 
-First of all, this video is highly recommended: https://www.youtube.com/watch?v=0j74jcxSunY
+First of all, [this video](https://www.youtube.com/watch?v=0j74jcxSunY) is highly recommended if you are new to i18n.
 
-The basic tool in code i18n is `_()`. In indico, this function is available by default (no need to import!) everywhere. So, the code:
+The basic tool in code i18n is `_()`. In indico, this function is available from `indico.util.i18n`. So, the code:
 
 ```python
+from indico.util.i18n import _
 print _('Fetch the cow')
 ```
-
-would be displayed as:
+results in:
 
 ```
 Fetchez la vache
 ```
 
-considering that we had a [wikipedia:Franglais Franglais] dictonary loaded. A dictionary is just a map that associates an "original string" with a "translated string". Every language will have its own dictionary, that is application dependent and had to be loaded beforehand (we will see more below). 
+(imagining that we had a previously loaded a [Franglais](https://en.wikipedia.org/wiki/Franglais) dictonary, of course)
+
+A dictionary is just a map that associates an "original string" with a "translated string". Every language will have its own dictionary, that is application dependent and had to be loaded beforehand (we will see more below). 
 
 Anyone who has done (web) interface programming before can immediately see some tricky use cases that would not work. For example:
 
