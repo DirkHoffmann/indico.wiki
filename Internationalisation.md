@@ -1,4 +1,4 @@
-# Internationalization (i18n): Quick Start
+# Internationalisation (i18n): Quick Start
 
 From v0.98 on, Indico relies on [Babel](http://babel.edgewall.org) to manage language dictionaries and provide some basic date formatting and other locale-related functions.
 
@@ -20,7 +20,7 @@ results in:
 Fetchez la vache
 ```
 
-(imagining that we had a previously loaded a [Franglais](https://en.wikipedia.org/wiki/Franglais) dictonary, of course)
+(imagining that we had a previously loaded a [Franglais](https://en.wikipedia.org/wiki/Franglais) dictionary, of course)
 
 A dictionary is just a map that associates an "original string" with a "translated string". Every language will have its own dictionary, that is application dependent and has to be loaded beforehand (we will see more below). 
 
