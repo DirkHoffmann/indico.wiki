@@ -206,22 +206,22 @@ print _('Error: <font color="red">%s!</font>') % _('Cannot execute')  # WRONG!
 
 Explanation: 
 In this example the spanish equivalent would use the form 
+
 ```
 '¡No puede ejecutar!'
-```, 
+```
 whereas french typography requests 
 ```
 'Ne peut pas exécuter !'
-```.
-
+```
 
 ### Numerical values
 
-If you are using numbers, percentages, etc. maybe you should see [this](http://babel.edgewall.org/wiki/Documentation/numbers.html).
+If you are using numbers, percentages, etc. [you should read this](http://babel.edgewall.org/wiki/Documentation/numbers.html).
 
 
 ### Common mistakes
-It is very hard to write/maintain an application that is 100% internationalized, since this requires a great deal of coordination not only with the translators, but between developers as well. Not only people usually forget to properly internationalize strings, but also when they remember to do so they choose to do it at the wrong place. Here are some examples of some good/bad practices.
+It is very hard to write/maintain an application that is 100% internationalised, since this requires a great deal of coordination not only with the translators, but between developers as well. Not only people usually forget to properly internationalise strings, but also when they remember to do so they choose to do it at the wrong place. Here are some examples of some good/bad practices.
 
 For example:
 
@@ -240,7 +240,7 @@ class UserContainer(object):
         return UserContainer._userTypes[self.user_type]
 ```
 
-Why is this wrong? Class attributes are initialized only once, *at module load time*. So, since modules are normally only loaded once *per process*, a French user that is using this app will _theoretically_ (see paragraph below) get the same translation as a Japanese one. The *right way* to do so would be delaying translation till the template is rendered: we could have a dictionary of "English" strings and then just call `_()` from the piece of template (or other i18n-safe code) that calls `getUserType`.
+Why is this wrong? Class attributes are initialised only once, *at module load time*. So, since modules are normally only loaded once *per process*, a French user that is using this app will _theoretically_ (see paragraph below) get the same translation as a Japanese one. The *right way* to do so would be delaying translation till the template is rendered: we could have a dictionary of "English" strings and then just call `_()` from the piece of template (or other i18n-safe code) that calls `getUserType`.
 
 Using `L_()` instead of `_()` would solve the problem as lazy translation would be forced, thus avoiding the immediate translation of the string at module load time.
 
@@ -260,10 +260,10 @@ This one should be easier to spot, if you consider that `Persistent` objects are
 
 ## Managing dictionaries
 
-This section concerns the programmatical management of the internationalisation files within InDiCo. 
+This section concerns the programmatic management of the internationalisation files within Indico. 
 If you want to use new translations or test your developments, you should read this.
 
-Babel does all the dirty work of extracting internationalised strings for us, and to create the respective `messages.pot` file. Since it is [integrated with setuptools](http://babel.edgewall.org/wiki/Documentation/setup.html), nothing more than `setup.py` is needed.
+Babel does all the dirty work of extracting internationalised strings for us, and to create the respective `messages.pot` file. Since it is [integrated with `setuptools`](http://babel.edgewall.org/wiki/Documentation/setup.html), nothing more than `setup.py` is needed.
 
 ### For developers
 
@@ -272,31 +272,29 @@ Babel does all the dirty work of extracting internationalised strings for us, an
 Extracting messages is the first step in the translation process. This should be done after any modification that includes new text strings that are displayed in the user interface or changes existing ones. 
 
 ```
-python setup.py extract_messages
-python setup.py extract_messages_js
+$ indico i18n extract_messages
+$ indico i18n extract_messages_js
 ```
 
-Notice that there are two catalogs: one for Python/Mako code (server side), and another one for JavaScript (client side). This allows us to have a lighter, client-side JavaScript dictionary.
+Notice that there are two catalogs: one for Python/template code (server side), and another one for JavaScript (client side). This allows us to have a lighter, client-side JavaScript dictionary.
 
 #### Creating a new dictionary
-In order to create a new translation dictionary for a new locale, you should use:
+In order to create a new translation dictionary for a new locale, you should use e.g.:
 
 ```
-python setup.py init_catalog --locale=pt_PT
-python setup.py init_catalog_js --locale=pt_PT
+$ indico i18n init_catalog --locale=pt_PT
+$ indico i18n init_catalog_js --locale=pt_PT
 ```
 
-(Replace `pt_PT` with your locale's name)
-
-This will take `messages.pot` and `messages-js.pot` and create new empty translation files (`messages.po` and `messages-js.po`) under the appropriate locale dir (`indico/locale/pt_PT` in this case).
+This will take `messages.pot` and `messages-js.pot` and create new empty translation files (`messages.po` and `messages-js.po`) under the appropriate locale dir (`indico/translations/pt_PT` in this case).
 
 #### Updating existing dictionaries
 
 After every message extraction, you should update the dictionaries that may already exist with the new catalog. That can be done using the following commands:
 
 ```
-python setup.py update_catalog
-python setup.py update_catalog_js
+$ indico i18n update_catalog
+$ indico i18n update_catalog_js
 ```
 
 After this, it's time to commit the result and push it to the global repo, so that Transifex will automatically fetch it and make it available for all the different translators. If for some reason this automatic mechanism doesn't work, you can always manually upload the `*.pot` files.
@@ -307,20 +305,17 @@ After all translation work is finished, you should replace the `*.po` files with
 
 ```
 python setup.py compile_catalog
-python setup.py compile_catalog_js
 ```
 
-Notice that the JS dictionary gets converted to JS/JSON code instead of an `*.mo`.
+Notice that the JS dictionary gets automatically generated from the `*.po` files (no need to explicitly compile it).
 
 And now the translations are ready for use by Indico or binary distribution.
 
 
 ### For translators
 
-We have created a [transifex project for Indico](https://www.transifex.net/projects/p/indico/). If you wish to take part in the translation effort, apply for the team corresponding to your language, or propose the creation of a new one if needed.
+We have a [transifex project for Indico](https://www.transifex.net/projects/p/indico/). If you wish to take part in the translation effort, apply for the team corresponding to your language, or propose the creation of a new one if needed.
 
 ## Resources
 
-[[| Here's a nice presentation](http://pyvideo.org/video/1746/internationalization-and-localization-done-right)], by Ruchi Varshney, on i18n done right in Python. The examples are Django-based, but the principles are the exact same.
-
-[[AddComment]]
+( [Here's a nice presentation](http://pyvideo.org/video/1746/internationalization-and-localization-done-right), by Ruchi Varshney, on i18n done right in Python. The examples are Django-based, but the principles are the exact same.
