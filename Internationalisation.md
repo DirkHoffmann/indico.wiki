@@ -1,4 +1,4 @@
-# Internationalization: Quick Start
+# Internationalization (i18n): Quick Start
 
 From v0.98 on, Indico relies on [Babel](http://babel.edgewall.org) to manage language dictionaries and provide some basic date formatting and other locale-related functions.
 
