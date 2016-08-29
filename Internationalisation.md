@@ -324,7 +324,7 @@ Then, execute the following command:[
 $ tx push -s
 ```
 
-That should be enough to update all languages.
+That should be enough to update the source strings for all languages.
 
 ### For translators
 
