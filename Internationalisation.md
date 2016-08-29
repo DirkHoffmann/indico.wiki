@@ -309,6 +309,22 @@ Notice that the JS dictionary gets automatically generated from the `*.po` files
 
 And now the translations are ready for use by Indico or binary distribution.
 
+### Uploading dictionary to Transifex (Dev Team only)
+
+You'll need the transifex client:
+
+```
+$ pip install transifex-client
+```
+
+Don't forget to set up [your `.transifexrc`](http://docs.transifex.com/client/config/#transifexrc).
+
+Then, execute the following command:[
+```
+$ tx push -s
+```
+
+That should be enough to update all languages.
 
 ### For translators
 
