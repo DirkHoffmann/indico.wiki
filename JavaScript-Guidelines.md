@@ -6,3 +6,4 @@ Use [eslint](http://eslint.org/)(there are plugins for IDEs) with the provided `
 
  * Use `evt` for the DOM event parameter in handlers;
  * Use `self` instead of `this` if `self` is already defined in the current scope;
+ * Use the prefix `$` for variables containing jQuery objects (example: `var $author = self.find('#author')`)
