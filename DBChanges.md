@@ -29,11 +29,14 @@ ALTER TABLE events.track_abstract_reviewers ADD COLUMN event_id INTEGER;
 ALTER TABLE events.track_abstract_reviewers ADD COLUMN id SERIAL NOT NULL;
 ALTER TABLE events.track_abstract_reviewers ALTER COLUMN track_id DROP NOT NULL;
 ALTER TABLE events.track_abstract_reviewers  ADD CONSTRAINT ck_track_abstract_reviewers_track_xor_event_id_null CHECK ((track_id IS NULL) != (event_id IS NULL));
+ALTER TABLE track_abstract_reviewers ADD CONSTRAINT pk_track_abstract_reviewers PRIMARY KEY (id);
+
 ALTER TABLE events.track_conveners DROP CONSTRAINT pk_track_conveners;
 ALTER TABLE events.track_conveners ADD COLUMN event_id INTEGER;
 ALTER TABLE events.track_conveners ADD COLUMN id SERIAL NOT NULL;
 ALTER TABLE events.track_conveners ALTER COLUMN track_id DROP NOT NULL;
 ALTER TABLE events.track_abstract_reviewers ADD CONSTRAINT ck_track_conveners_track_xor_event_id_null CHECK ((track_id IS NULL) != (event_id IS NULL));
+ALTER TABLE track_conveners ADD CONSTRAINT pk_track_conveners PRIMARY KEY (id);
 
 CREATE INDEX ix_track_abstract_reviewers_event_id ON events.track_abstract_reviewers (event_id);
 CREATE INDEX ix_track_conveners_event_id ON events.track_conveners (event_id);
