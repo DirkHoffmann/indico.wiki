@@ -21,7 +21,7 @@ ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_duplicate_of_i
 ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_merged_into_id_only_merged CHECK (((state = 5) = (merged_into_id IS NOT NULL)));
 ```
 
-### `xxxxxxxx`
+### `bb6422b`
 
 ```sql
 ALTER TABLE events.track_abstract_reviewers DROP CONSTRAINT pk_track_abstract_reviewers;
