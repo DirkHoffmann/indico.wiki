@@ -2,6 +2,13 @@
 
 For version **1.9.9**, `devel` branch.
 
+### `669a6b4`
+
+```sql
+UPDATE event_abstracts.abstracts SET judge_id = 70711 WHERE state IN (3, 4, 5, 6) AND judge_id IS NULL;
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_judge_if_judged CHECK ((state IN (3, 4, 5, 6)) = (judge_id IS NOT NULL));
+```
+
 ### `xxxxxxxx`
 
 ```sql
