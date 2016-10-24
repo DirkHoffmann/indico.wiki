@@ -2,6 +2,13 @@
 
 For version **1.9.9**, `devel` branch.
 
+### `875b652`
+
+```sql
+UPDATE event_abstracts.abstracts SET judgment_dt = now() WHERE judge_id IS NOT NULL AND judgment_dt IS NULL;
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_judgment_dt_if_judged CHECK (((state = ANY (ARRAY[3, 4, 5, 6])) = (judgment_dt IS NOT NULL)));
+```
+
 ### `669a6b4`
 
 ```sql
