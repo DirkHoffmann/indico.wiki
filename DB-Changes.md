@@ -9,25 +9,6 @@ UPDATE event_abstracts.abstracts SET judge_id = 70711 WHERE state IN (3, 4, 5, 6
 ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_judge_if_judged CHECK ((state IN (3, 4, 5, 6)) = (judge_id IS NOT NULL));
 ```
 
-### `xxxxxxxx`
-
-```sql
-ALTER TABLE event_abstracts.abstract_reviews DROP CONSTRAINT ck_abstract_reviews_prop_track_id_only_accepted;
-ALTER TABLE event_abstracts.abstract_reviews DROP CONSTRAINT fk_abstract_reviews_proposed_track_id_tracks;
-ALTER TABLE event_abstracts.abstract_reviews DROP COLUMN proposed_track_id;
-```
-
-### `xxxxxxxx`
-
-```sql
-UPDATE event_abstracts.abstracts SET accepted_contrib_type_id = NULL WHERE (state != 3) and (accepted_contrib_type_id IS NOT NULL);
-UPDATE event_abstracts.abstracts SET accepted_track_id = NULL WHERE (state != 3) and (accepted_track_id IS NOT NULL);
-ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_accepted_contrib_type_id_only_accepted CHECK (((state = 3) OR (accepted_contrib_type_id IS NULL)));
-ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_accepted_track_id_only_accepted CHECK (((state = 3) OR (accepted_track_id IS NULL)));
-ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_duplicate_of_id_only_duplicate CHECK (((state = 6) = (duplicate_of_id IS NOT NULL)));
-ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_merged_into_id_only_merged CHECK (((state = 5) = (merged_into_id IS NOT NULL)));
-```
-
 ### `bb6422b`
 
 ```sql
@@ -49,4 +30,23 @@ ALTER TABLE events.track_conveners ADD CONSTRAINT fk_track_conveners_event_id_ev
 
 CREATE INDEX ix_track_abstract_reviewers_event_id ON events.track_abstract_reviewers (event_id);
 CREATE INDEX ix_track_conveners_event_id ON events.track_conveners (event_id);
+```
+
+### `xxxxxxxx`
+
+```sql
+UPDATE event_abstracts.abstracts SET accepted_contrib_type_id = NULL WHERE (state != 3) and (accepted_contrib_type_id IS NOT NULL);
+UPDATE event_abstracts.abstracts SET accepted_track_id = NULL WHERE (state != 3) and (accepted_track_id IS NOT NULL);
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_accepted_contrib_type_id_only_accepted CHECK (((state = 3) OR (accepted_contrib_type_id IS NULL)));
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_accepted_track_id_only_accepted CHECK (((state = 3) OR (accepted_track_id IS NULL)));
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_duplicate_of_id_only_duplicate CHECK (((state = 6) = (duplicate_of_id IS NOT NULL)));
+ALTER TABLE event_abstracts.abstracts ADD CONSTRAINT ck_abstracts_merged_into_id_only_merged CHECK (((state = 5) = (merged_into_id IS NOT NULL)));
+```
+
+### `xxxxxxxx`
+
+```sql
+ALTER TABLE event_abstracts.abstract_reviews DROP CONSTRAINT ck_abstract_reviews_prop_track_id_only_accepted;
+ALTER TABLE event_abstracts.abstract_reviews DROP CONSTRAINT fk_abstract_reviews_proposed_track_id_tracks;
+ALTER TABLE event_abstracts.abstract_reviews DROP COLUMN proposed_track_id;
 ```
