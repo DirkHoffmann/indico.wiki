@@ -2,6 +2,12 @@
 
 For version **1.9.9**, `devel` branch.
 
+### `02d5746`
+
+```sql
+ALTER TABLE events.persons ADD COLUMN invited_dt timestamp without time zone;
+```
+
 ### `875b652`
 
 ```sql
