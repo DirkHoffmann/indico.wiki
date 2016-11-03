@@ -6,7 +6,7 @@ Sorted by newest first.
 ### `55f7efa` 
 
 ``` sql
-ALTER TABLE event_abstracts.abstract_comments ADD COLUMN visibility smallint DEFAULT 3;
+ALTER TABLE event_abstracts.abstract_comments ADD COLUMN visibility smallint DEFAULT 3 NOT NULL;
 ALTER TABLE event_abstracts.abstract_comments ALTER visibility DROP DEFAULT;
 ALTER TABLE event_abstracts.abstract_comments ADD CONSTRAINT ck_abstract_comments_valid_enum_visibility CHECK ((visibility = ANY (ARRAY[1, 2, 3, 4, 5])));
 ```
