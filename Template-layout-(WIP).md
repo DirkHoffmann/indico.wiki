@@ -28,8 +28,7 @@ The available blocks are:
 * `content`
 
 ### {% block content %}
-The `content` block should be split to `<section>`s.
-To give a title to a section, use the following structure:
+The `content` block should be split to `<section>`s. The following structure will apply the proper styling and spacing to the sections of the page:
 ``` html
 <section>
     <div class="header">
