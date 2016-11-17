@@ -1,4 +1,9 @@
 ## Toolbars
+Every toolbar needs to be wrapped by
+``` html
+<div class="flex"> ... </div>
+```
+
 ### Left toolbar
 ``` html
 <div class="toolbar">...</div>
