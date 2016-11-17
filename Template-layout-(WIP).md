@@ -1,21 +1,24 @@
 ## Toolbars
-Every toolbar needs to be wrapped by
-``` html
-<div class="flex"> ... </div>
-```
-
 ### Left toolbar
+> ![](http://i.imgur.com/fYX8p6x.png)
+
 ``` html
 <div class="toolbar">...</div>
 ```
 ### Right toolbar
+> ![](http://i.imgur.com/AN10IFj.png)
+
 ``` html
 <div class="toolbar flex-right">...</div>
 ```
 ### Left and right toolbars
+> ![](http://i.imgur.com/3GRaTOA.png)
+
 ``` html
-<div class="toolbar stretch">...</div>
-<div class="toolbar">...</div>
+<div class="flex space-between">
+    <div class="toolbar">...</div>
+    <div class="toolbar">...</div>
+</div>
 ```
 
 ## Conference page
