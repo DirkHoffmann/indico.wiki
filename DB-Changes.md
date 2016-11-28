@@ -3,6 +3,13 @@
 For version **1.9.9**, `devel` branch.
 Sorted by newest first.
 
+### `f4b6d9ed0`
+
+```sql
+ALTER TABLE events.persons ADD COLUMN is_untrusted boolean NOT NULL DEFAULT false;
+ALTER TABLE events.persons ALTER COLUMN is_untrusted DROP DEFAULT;
+```
+
 ### `55f7efa` 
 
 ``` sql
