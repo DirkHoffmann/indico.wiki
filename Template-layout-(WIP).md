@@ -9,13 +9,13 @@
 > ![](http://i.imgur.com/AN10IFj.png)
 
 ``` html
-<div class="toolbar flex-right">...</div>
+<div class="toolbar f-j-end">...</div>
 ```
 ### Left and right toolbars
 > ![](http://i.imgur.com/3GRaTOA.png)
 
 ``` html
-<div class="flex space-between">
+<div class="toolbars">
     <div class="toolbar">...</div>
     <div class="toolbar">...</div>
 </div>
