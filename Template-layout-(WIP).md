@@ -45,11 +45,8 @@ The `content` block should be split to `<section>`s. The following structure wil
             <!-- For a toolbar in the same line as the h3 just add a simple toolbar below it: -->
             <div class="toolbar">...</div>
         </div>
-        <!-- Otherwise, if you want a toolbar (or toolbars) in the next line, just wrap them in a header-row div: -->
-        <div class="header-row">
-            <div class="toolbar stretch">...</div>
-            <div class="toolbar">...</div>
-        </div>
+        <!-- Otherwise, if you want a toolbar (or toolbars) in the next line, add them here: -->
+        <div class="toolbar">...</div>
     </div>
     <div>
         <!-- Content of the section -->
