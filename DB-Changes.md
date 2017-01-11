@@ -3,6 +3,13 @@
 For version **1.9.10**, `devel` branch.
 Sorted by newest first.
 
+### xxxxxxx
+
+```sql
+SET search_path = event_paper_reviewing, pg_catalog;
+ALTER TABLE revisions ADD COLUMN judgment_comment text NOT NULL;
+```
+
 ### 7a2b43d
 
 ```sql
