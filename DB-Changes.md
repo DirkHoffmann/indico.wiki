@@ -3,7 +3,7 @@
 For version **1.9.10**, `devel` branch.
 Sorted by newest first.
 
-### xxxxxxx
+### xxxxxxx (not merged yet)
 
 ```sql
 SET search_path = event_paper_reviewing, pg_catalog;
