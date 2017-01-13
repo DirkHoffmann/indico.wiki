@@ -1,6 +1,5 @@
 ## Code style/basic mistakes
 
-```
 * Thou shalt leave a blank line between selectors. Example:
 ```sass
 .foo {
