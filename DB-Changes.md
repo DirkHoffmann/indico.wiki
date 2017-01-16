@@ -5,16 +5,14 @@ Sorted by newest first.
 
 ### e75fa78 (2017/01/11)
 ```sql
-SET search_path = event_paper_reviewing, pg_catalog;
-ALTER TABLE revisions ADD COLUMN judgment_comment text NOT NULL;
+ALTER TABLE event_paper_reviewing.revisions ADD COLUMN judgment_comment text NOT NULL;
 ```
 
 ### 7a2b43d
 
 ```sql
-SET search_path = event_paper_reviewing, pg_catalog;
-ALTER TABLE templates ADD COLUMN description text NOT NULL;
-ALTER TABLE templates ADD COLUMN name text NOT NULL;
-ALTER TABLE review_questions ADD COLUMN type smallint NOT NULL;
-ALTER TABLE review_questions ADD CONSTRAINT ck_review_questions_valid_enum_type CHECK ((type = ANY (ARRAY[1, 2])));
+ALTER TABLE event_paper_reviewing.templates ADD COLUMN description text NOT NULL;
+ALTER TABLE event_paper_reviewing.templates ADD COLUMN name text NOT NULL;
+ALTER TABLE event_paper_reviewing.review_questions ADD COLUMN type smallint NOT NULL;
+ALTER TABLE event_paper_reviewing.review_questions ADD CONSTRAINT ck_review_questions_valid_enum_type CHECK ((type = ANY (ARRAY[1, 2])));
 ```
