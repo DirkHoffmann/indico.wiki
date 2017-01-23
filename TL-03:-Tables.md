@@ -30,7 +30,7 @@
 
 ![](http://i.imgur.com/gOIdnSm.png)
 
-> Example: `indico/modules/events/contributions/templates/management/_subcontribution_list.html`
+> Example: `indico/modules/events/contributions/templates/management/_subcontribution_list.html` ([link](https://github.com/indico/indico/blob/master/indico/modules/events/contributions/templates/management/_subcontribution_list.html))
 
 #### Using inside an `.i-box`
 
