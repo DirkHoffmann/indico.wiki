@@ -67,6 +67,3 @@ Example:
 ``` html
 <div class="toolbar space-after">...</div>
 ```
-
----
-Images: http://imgur.com/a/sGoPk
