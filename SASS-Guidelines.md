@@ -10,3 +10,5 @@
     // rules
 }
 ```
+
+* Use `>` instead of `& >`.
