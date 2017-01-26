@@ -13,7 +13,7 @@
 
 * Use `>` instead of `& >`.
 
-```
+```sass
 .foo {
   > .bar {
   }
