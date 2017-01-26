@@ -16,6 +16,7 @@
 ```sass
 .foo {
   > .bar {
+    // rules
   }
 }
 ```
