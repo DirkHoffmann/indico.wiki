@@ -20,3 +20,11 @@
   }
 }
 ```
+
+* Use `::` instead of `:` to style pseudo-elements ([MDN](https://developer.mozilla.org/en/docs/Web/CSS/Pseudo-elements)):
+
+```sass
+.foo::before {
+    // rules
+}
+```
