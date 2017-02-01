@@ -3,6 +3,15 @@
 For version **1.9.10**, `devel` branch.
 Sorted by newest first.
 
+### 1d3b4d8 (2017-02-01)
+```sql
+ALTER TABLE event_paper_reviewing.review_comments
+        ADD COLUMN visibility smallint NOT NULL;
+
+ALTER TABLE event_paper_reviewing.review_comments
+        ADD CONSTRAINT ck_review_comments_valid_enum_visibility CHECK ((visibility = ANY (ARRAY[1, 2, 3, 4])));
+```
+
 ### 8bf967b61 (2017-01-18)
 ```sql
 
