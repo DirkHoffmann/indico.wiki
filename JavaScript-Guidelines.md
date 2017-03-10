@@ -1,6 +1,6 @@
 ## Code style/basic mistakes
 
-Use [eslint](http://eslint.org/)(there are plugins for IDEs) with the provided `.eslintrc.yml` file (should be automatic).
+Use [eslint](http://eslint.org/) (there are plugins for IDEs) with the provided `.eslintrc.yml` file (should be automatic).
 
 ## Naming of stuff
 
