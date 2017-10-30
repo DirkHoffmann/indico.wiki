@@ -20,8 +20,13 @@ Note that there are presently four sources of indico documentation:
 
 ## Resources
  * [[Administrators]]
+ * Developers
+   - [[Internationalisation]] (i18n)
+   - [[Survival Pack]]
  * **Translators**: Indico is using a [project on transifex](https://www.transifex.com/organization/indico/dashboard) for managing the [i18n](https://en.wikipedia.org/wiki/Internationalization_and_localization) files.
 
 ## Development
  * [[Indico 2.0]]
  * [[Plugins]]
+ * Development guidelines
+   - [[JavaScript]]
